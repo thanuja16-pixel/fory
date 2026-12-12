@@ -321,7 +321,7 @@ targets: [
 ```
 
 See the [Swift guide](https://fory.apache.org/docs/object-serialization/swift/) for generated
-serializer setup.
+serializer setup..
 
 **Development From Source**
 
